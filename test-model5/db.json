@@ -1,0 +1,91 @@
+{
+  "categories": [
+    {
+      "id": "1",
+      "name": "Giảm đau",
+      "description": "Thuốc giảm đau"
+    },
+    {
+      "id": "2",
+      "name": "Kháng sinh",
+      "description": "Thuốc kháng sinh"
+    },
+    {
+      "id": "3",
+      "name": "Vitamin",
+      "description": "Bổ sung vitamin"
+    }
+  ],
+  "products": [
+    {
+      "id": "1b03",
+      "code": "PROD-0001",
+      "name": "Panadol Extra",
+      "description": "Thuốc giảm đau, hạ sốt",
+      "categoryId": 1,
+      "price": 35000,
+      "quantity": 50,
+      "importDate": "2025-10-28"
+    },
+    {
+      "id": "2cfe",
+      "code": "PROD-0002",
+      "name": "Amoxicillin 500mg",
+      "description": "Kháng sinh phổ rộng",
+      "categoryId": 2,
+      "price": 45000,
+      "quantity": 40,
+      "importDate": "2025-09-15"
+    },
+    {
+      "id": "3af8",
+      "code": "PROD-0003",
+      "name": "Paracetamol STADA 500mg",
+      "description": "Giảm đau, hạ sốt",
+      "categoryId": 1,
+      "price": 28000,
+      "quantity": 60,
+      "importDate": "2025-08-10"
+    },
+    {
+      "id": "4d21",
+      "code": "PROD-0004",
+      "name": "Cephalexin 500mg",
+      "description": "Kháng sinh điều trị nhiễm khuẩn",
+      "categoryId": 2,
+      "price": 52000,
+      "quantity": 45,
+      "importDate": "2025-07-22"
+    },
+    {
+      "id": "5ed4",
+      "code": "PROD-0005",
+      "name": "Vitamin C sủi 1000mg",
+      "description": "Tăng sức đề kháng",
+      "categoryId": 3,
+      "price": 95000,
+      "quantity": 80,
+      "importDate": "2025-10-05"
+    },
+    {
+      "id": "6f9d",
+      "code": "PROD-0006",
+      "name": "Alpha Chymotrypsin",
+      "description": "Chống viêm, giảm phù nề",
+      "categoryId": 1,
+      "price": 65000,
+      "quantity": 30,
+      "importDate": "2025-09-30"
+    },
+    {
+      "id": "e2b0",
+      "code": "PROD-0007",
+      "name": "Vitamin D3 1000IU",
+      "description": "Vitamin D3 1000IU",
+      "categoryId": 3,
+      "price": 59000,
+      "quantity": 10,
+      "importDate": "2025-11-04"
+    }
+  ]
+}
